@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+    <div class="main-container">
+        <div class="left">
+             <img src="./assets/img/bg.jpg" alt="background" class="bg">
+            <img src="./assets/img/logo.svg" alt="logo" class="logo">
+        </div>
+      <div class="right">
+              <h1>Get iintoo it today</h1>
+            <p>There is no charge or obligation upon registration.</p>
+            <div>
+                 <button class="FBbutton" onclick="window.location.href='https://facebook.com/'" ><img src="./assets/img/facebook.svg" alt="facebook" class="FBicon">Register with Facebook</a></button> 
+                 <button class="LNbutton" onclick="window.location.href='https://www.linkedin.com'"><img src="./assets/img/linkedin.svg" alt="linkedin" class="LNicon">Register with Linkedin</a></button> 
+                 
+            </div>
+            <div class="shorter">
+              <div class="divider">
+                <span>OR</span>
+              </div>
+        </div>
+        <form class="between">
+        <div class="userinputs">
+            <div class="email">
+              <input type="email" class="ph" required>
+              <label for="ph" class="inside">Email</label>
+            </div>
+            <div class="phone">
+              <input type="number" class="ph" required>
+              <label for="ph" class="inside">Phone</label>
+            </div>
+        </div>
+        <section>
+        <h2>What type of investor are you?</h2>
+        <p>Select the type of investor you are below.</p>
+        </section>
+        <div class="labels">
+          <label><input type="radio" name="investor" class="lvl" checked>Individual<div class="info tltp1">i<span class="tooltip1 tltp">Is Individual</span></div></label>   
+          <label><input type="radio" name="investor" class="lvl">Business<div class="info tltp2">i<span class="tooltip2 tltp">Is Business</span></div></label>
+          <label><input type="radio" name="investor" class="lvl">IRA<div class="info tltp3">i<span class="tooltip3 tltp">Is IRA</span></div></label>
+          <label><input type="radio" name="investor" class="lvl">Trust<div class="info tltp4">i<span class="tooltip4 tltp">Is Trust</span></div></label>
+        </div>
+        <div>
+        <input type="checkbox" class="checkbox" required> I agree to the terms and receiving notifications from iintoo <a href="#"> View full terms</a>
+        </div>
+        <button class="create">Create Account</button>
+        </form>
+        </div>
+    </div>
+</body>
+</html>

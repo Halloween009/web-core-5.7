@@ -1,0 +1,194 @@
+@font-face{
+    font-family: Barlow;
+    src: url(./assets/font/barlow/Barlow-Light.otf);
+}
+body{
+    padding: 60px;
+    background-color: #EFF6FF;
+    font-family: Barlow;
+    color: #2A4A5C;
+}
+section{
+    margin-bottom: 30px;
+}
+.main-container{
+    background-color: white;
+    display: flex;
+    width: 1500px;  
+    height: 62.5em;
+}
+.right{
+    margin-left: 100px;
+    margin-top: 120px;
+}
+.left{
+    position: relative;
+}
+.logo{
+    width: 200px;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+
+}.FBicon,.LNicon{
+    height: 18px;
+    left: 10px;
+    position: absolute;
+}
+.FBbutton{
+    background-color: #255A9B;
+    border: none;
+    color:white;
+    height: 40px;
+    width: 240px;
+    font-size: 15px;;
+    position: relative;
+    margin-top: 30px;
+}
+.FBbutton:hover{
+    border: 1px solid #EEEEEE;
+}
+.LNbutton{
+    background-color:#0076B6;
+    border: none;
+    color:#EEEEEE;
+    height: 40px;
+    width: 240px;
+    font-size: 15px;
+    position: relative;
+    margin-left: 40px;
+}
+.LNbutton:hover{
+    border: 1px solid #EEEEEE;
+}
+.LNicon{
+    height: 18px;
+    left: 10px;
+    position: absolute;
+}
+.shorter{
+    width: 300px;
+    margin: auto;
+}
+.divider{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    font-size: 13px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+.divider::before, .divider::after{
+    content: '';
+    flex: 1;
+    border-bottom: 1px solid #7B8A92;
+}
+.divider::before{
+    margin-right: 0.7em;
+}
+.divider::after{
+    margin-left: 0.7em;
+}
+.between{
+    display:flex;
+    flex-direction: column;
+    margin-bottom: 50px;
+}
+.userinputs{
+    display: flex;
+    gap: 50px;
+}
+.ph{
+    margin-top: 5px;
+    padding-top: 15px;
+    padding-left: 10px;
+    height: 30px;
+    width: 220px;
+    font-size: 13px;
+    border: 1px solid #EEEEEE;
+}
+.ph:focus{
+    outline: none;
+    border-color: #EEEEEE;
+    border-left-color:#3698FB;
+}
+.email{
+    position: relative;
+}
+.phone{
+    position: relative;
+}
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button{
+    -webkit-appearance: none;
+}
+.inside{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    font-size: 12px;
+    color: #96A5B1;
+}
+.labels{
+    display: flex;
+    gap: 30px;
+    font-size: 15px;
+}
+.lvl+.info{
+    margin-left: 5px;
+}
+.info{ 
+    position: relative;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 10px;
+    width: 10px;
+    height: 10px;
+    border: 3px solid gainsboro;
+    border-radius: 50%;
+    color: #AFAFAF;
+}
+.tltp{
+    position: absolute;
+    bottom: -40px;
+    right: 10px;
+    height: 25px;
+    text-align: center;
+    box-shadow: 2px 2px 1px 0px #AFAFAF;
+    width: 100px;
+    font-size: 17px;
+    z-index: 1;
+}
+.tltp{
+    visibility:hidden;
+}
+.tltp1:hover .tooltip1{
+    visibility: visible;
+}
+.tltp2:hover .tooltip2{
+    visibility: visible;
+}
+.tltp3:hover .tooltip3{
+    visibility: visible;
+}
+.tltp4:hover .tooltip4{
+    visibility: visible;
+}
+.checkbox{
+    margin-top: 100px;
+    margin-bottom: 50px;
+    left: 0;
+    align-items:flex-start;
+}
+.create{
+    width: 300px;
+    height: 50px;
+    border:none;
+    background-color:#3698FB;
+    color: white;
+    border-radius: 15px;
+}
+.create:hover{
+    border: 1px solid #EEEEEE;
+}
